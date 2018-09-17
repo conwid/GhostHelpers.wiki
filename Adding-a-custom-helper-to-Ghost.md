@@ -1,0 +1,1 @@
+Adding a custom helper to Ghost
