@@ -15,25 +15,25 @@ First, you have to set up a service account that can be authenticated and author
 1. Go to console.developer.google.com and sign in with the account that owns the Google Analytics account.
 2. Create a new project (this is fairly simple, you just have to specify a name).
 3. On the project dashboard, select 'ENABLE APIS AND SERVICES'.
-![](/images//01_dashboard.png)
+![](/images/01_dashboard.png)
 4. Type 'Analytics' into the searchbox and then enable the Google Analytics Reporing API and the Analytics API (just click on the search result and on the details page, simply press the button).
-![](/images//02_enable_services.png)
+![](/images/02_enable_services.png)
 5. Go back to the dashboard and choose the Credentials option.
-![](/images//03_credentials.png)
+![](/images/03_credentials.png)
 6. Choose 'Create credentials' and then 'Service account key'.
-![](/images//04_create_key.png)
+![](/images/04_create_key.png)
 7. Choose a name for your service account. For the 'Role', select 'Project', then 'Viewer'. Finally, select the JSON option and download the file containing the account information. Be sure to keep this somewhere safe, because the information in it cannot be recovered later.
-![](/images//05_setup_account.png)
+![](/images/05_setup_account.png)
 8. Go to your Google Analytics account and chose the Admin option (bottom left corner).
-![](/images//06_ga_admin.png)
+![](/images/06_ga_admin.png)
 8. Choose the property to which you want to download data for (i.e. your website) and the view you want to download data from. In the example, the default 'All website data' is used.
-![](/images//07_select_view.png)
+![](/images/07_select_view.png)
 9. From the View Settings blade, get the View ID.
-![](/images//08_viewid.png)
+![](/images/08_viewid.png)
 10. On the User management blade, add a new user. 
-![](/images//09_new_user.png)
+![](/images/09_new_user.png)
 11. Specify the e-mail address of the service account (you can get that from the JSON file you downloaded in step 7). Choose 'Read & Analyze' for the permission.
-![](/images//10_edit_new_user.png)
+![](/images/10_edit_new_user.png)
 12. For the next steps, you'll need the View ID from step 9, and "client_email" and the "private_key" values from the JSON file downloaded in step 7.
 13. Set the GA_CLIENT_EMAIL environment variable to the value of "client_email", and the GA_PRIVAT_KEY environment variable to the value of "private_key" from the previous step. You'll need the viewId when actually using the helper, as shown in the Examples section.
 
