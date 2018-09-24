@@ -7,3 +7,11 @@ The aim of this wiki is to show you how to add the helpers from this repository 
 * [Creating a Ghost helper to download Google Analytics data]()
 
 > Note that most the information presented both in this repo and on my blog are from an undocumented source (mostly my trial-and-error approach and some blog posts that I found online). Use this at your own risk (and of course, always be creatin' backups :) ).
+
+### Other info
+
+Here are some links from other authors that you might also find useful when creating your custom helpers:
+* https://www.triplet.fi/blog/using-ghost-apps-to-add-custom-handlebars-helpers-to-your-theme/
+* https://www.neoito.com/blog/posts/ghost-cms-on-steroids-with-custom-block-helpers
+* https://whitfin.io/adding-custom-ghost-handlebars-helpers/
+* https://stackoverflow.com/questions/27356986/ghost-newest-post-with-specific-tag-on-the-front-page/33168554
