@@ -12,7 +12,7 @@ N/A
 
 The first, required parameter is the list object that you want to group. This parameter is not specified by name.
 
-* by : _required_, _string_ This is the function that will be used to group the list of objects. It has to take a single parameter. At runtime, the parameter is an element of the list that you pass in as the first parameter, so be sure to use the parameter accordingly. __Also note that for know, you have to specify the whole function in one line.__
+* by : _required_, _string_ This is the function that will be used to group the list of objects. It has to take a single parameter. At runtime, the parameter is an element of the list that you pass in as the first parameter, so be sure to use the parameter accordingly. __Also note that for now, you have to specify the whole function in one line.__
 
 ## How it works
 
