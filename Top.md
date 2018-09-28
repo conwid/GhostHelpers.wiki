@@ -50,13 +50,13 @@ The helper issues a properly constructed request to the Google Analytics API to 
 * Pages that are used for pagination (the url contains /page/ )
 * Pages that are tag pages (the url contains /tag/)
 * Pages whose url contains the '&' character (these are most likely spam requests)
-Inside the block helper, you can use the _postTitle_, _postUrl_ and _viewCount_ properties.
+Inside the block helper, you can use the usual post attributes like _title_, _url_ etc. and an extra _viewCount_ property, that shows how many times in the given interval the post was visited.
 
 
 ## Example
 This snippet downloads this week's most viewed 10 posts and outputs links to them.
 ```
 {{#top interval = 'thisWeek' maxItems=10}}
-  <a href="{{@blog.url}}{{postUrl}}">{{postTitle}} ({{viewCount}})</a>	    
+  <a href="{{url}}">{{title}} ({{viewCount}})</a>	    
 {{/top}}
 ```
