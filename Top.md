@@ -50,13 +50,15 @@ The helper issues a properly constructed request to the Google Analytics API to 
 * Pages that are used for pagination (the url contains /page/ )
 * Pages that are tag pages (the url contains /tag/)
 * Pages whose url contains the '&' character (these are most likely spam requests)
-Inside the block helper, you can use the usual post attributes like _title_, _url_ etc. and an extra _viewCount_ property, that shows how many times in the given interval the post was visited.
+Inside the block helper, you can use the _posts_ property to foreach over inside the _top_ helper (just like you'd do with the built-in _get_ helper). Inside the _foreach_, you can use the usual [post attributes](https://themes.ghost.org/docs/post-context) and an additional _viewCount_ property that contains the number of views for the post in the given interval.
 
 
 ## Example
 This snippet downloads this week's most viewed 10 posts and outputs links to them.
 ```
-{{#top interval = 'thisWeek' maxItems=10}}
-  <a href="{{url}}">{{title}} ({{viewCount}})</a>	    
+{{#top  viewId = '123456789' interval = 'allTime'  maxItems=10}}
+    {{#foreach posts}}        
+        <a href="{{url}}">{{title}} ({{viewCount}})</a>	    
+    {{/foreach}}
 {{/top}}
 ```
