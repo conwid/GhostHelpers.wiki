@@ -35,7 +35,7 @@ First, you have to set up a service account that can be authenticated and author
 11. Specify the e-mail address of the service account (you can get that from the JSON file you downloaded in step 7). Choose 'Read & Analyze' for the permission.
 ![](https://dotnetfalconcontent.blob.core.windows.net/ghosthelper-github-content/10_edit_new_user.png)
 12. For the next steps, you'll need the View ID from step 9, and "client_email" and the "private_key" values from the JSON file downloaded in step 7.
-13. Set the GA_CLIENT_EMAIL environment variable to the value of "client_email", and the GA_PRIVAT_KEY environment variable to the value of "private_key" from the previous step. You'll need the viewId when actually using the helper, as shown in the Examples section.
+13. Set the GA_CLIENT_EMAIL environment variable to the value of "client_email", and the GA_PRIVATE_KEY environment variable to the value of "private_key" from the previous step. You'll need the viewId when actually using the helper, as shown in the Examples section.
 
 ## Parameters
 
